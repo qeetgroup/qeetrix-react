@@ -239,6 +239,6 @@
   },
   "devDependencies": {
     "publint": "^0.3.25",
-    "@arethetypeswrong/cli": "^0.18.5"
+    "@arethetypeswrong/cli": "^0.18.6"
   }
 }
